@@ -8,7 +8,7 @@ In this report, I analyzed a PCAP of a simulated drive-by download incident. I u
 
 
 ## Findings
-- The user accessed www.psicologia-online.com.
+- The user accessed www.psicologia-online[.]com.
 - The user then was redirected to seris.biz.
 - The website seris.biz responded with a 302 Found redirect to kanon-finale.com.
 - The website kanon-finale.com returned obfuscated JavaScript archives that were x-java-archive applications.
